@@ -1,6 +1,6 @@
-# Church Volunteer Sign-Up
+# RCCG The Eagles Ark Volunteer Sign-Up
 
-Church Volunteer Sign-Up is a small browser-based application for viewing upcoming church service and event volunteer opportunities.
+RCCG The Eagles Ark Volunteer Sign-Up is a small browser-based application created for RCCG The Eagles Ark to display upcoming church service and event volunteer opportunities.
 
 ## Purpose
 
